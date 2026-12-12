@@ -1,0 +1,115 @@
+{
+  "sha256": {
+    "airline.zip": "c0dbee48cac32110a607430dc5c1941a1728383adef20a893ded91adbbba2de2",
+    "uci.zip": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343"
+  },
+  "raw": 17640,
+  "clean": 17098,
+  "train": 11968,
+  "validation": 2565,
+  "test": 2565,
+  "seed": 42,
+  "classCounts": {
+    "negative": 10541,
+    "positive": 3649,
+    "neutral": 2908
+  },
+  "sourceCounts": {
+    "Airline": 14132,
+    "IMDb": 993,
+    "Yelp": 993,
+    "Amazon": 980
+  },
+  "vocabulary": 28770,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8089668615984406,
+      "macroF1": 0.7643022940724379
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.8031189083820662,
+      "macroF1": 0.7519698318994662
+    }
+  },
+  "winner": "Logistic Regression",
+  "baseline": 0.6163742690058479,
+  "evaluation": {
+    "accuracy": 0.7968810916179337,
+    "macroF1": 0.7405285415431172,
+    "correct": 2044,
+    "report": {
+      "positive": {
+        "precision": 0.7535211267605634,
+        "recall": 0.781021897810219,
+        "f1-score": 0.7670250896057348,
+        "support": 548.0
+      },
+      "neutral": {
+        "precision": 0.5863636363636363,
+        "recall": 0.591743119266055,
+        "f1-score": 0.589041095890411,
+        "support": 436.0
+      },
+      "negative": {
+        "precision": 0.8721901091843288,
+        "recall": 0.8589500316255535,
+        "f1-score": 0.8655194391332058,
+        "support": 1581.0
+      },
+      "accuracy": 0.7968810916179337,
+      "macro avg": {
+        "precision": 0.7373582907695094,
+        "recall": 0.7439050162339425,
+        "f1-score": 0.7405285415431172,
+        "support": 2565.0
+      },
+      "weighted avg": {
+        "precision": 0.798252119118814,
+        "recall": 0.7968810916179337,
+        "f1-score": 0.797480662838893,
+        "support": 2565.0
+      }
+    },
+    "labels": [
+      "positive",
+      "neutral",
+      "negative"
+    ],
+    "matrix": [
+      [
+        428,
+        54,
+        66
+      ],
+      [
+        45,
+        258,
+        133
+      ],
+      [
+        95,
+        128,
+        1358
+      ]
+    ],
+    "noFeatures": 4,
+    "bySource": {
+      "Airline": {
+        "n": 2138,
+        "accuracy": 0.7960710944808232
+      },
+      "Amazon": {
+        "n": 125,
+        "accuracy": 0.784
+      },
+      "IMDb": {
+        "n": 176,
+        "accuracy": 0.8068181818181818
+      },
+      "Yelp": {
+        "n": 126,
+        "accuracy": 0.8095238095238095
+      }
+    }
+  }
+}

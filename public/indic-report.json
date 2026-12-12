@@ -1,0 +1,71 @@
+{
+  "sourceHashes": {
+    "hindi-train.xlsx": "e684996c17e44c39a990f65a28ce6067db8bcc786b1df7db5f5ad18bebc77eea",
+    "hindi-test.xlsx": "e52ccaf4e749ca1c0e72ae587e1fa797e7c9e40830caea72d28f3233de4722a8",
+    "hinglish.csv": "07de7acda7aad8dde6e55797711c6d5de6b1380a142b1a348cc7b0ab07f19fc6"
+  },
+  "clean": 7168,
+  "training": 4617,
+  "validation": 1155,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.664069264069264,
+      "macroF1": 0.6220994814201112
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.6753246753246753,
+      "macroF1": 0.6100814223318091
+    }
+  },
+  "winner": "Logistic Regression",
+  "test": {
+    "Hindi": {
+      "accuracy": 0.7411764705882353,
+      "macroF1": 0.6766644820038796,
+      "total": 765,
+      "correct": 567,
+      "zero": 0,
+      "matrix": [
+        [
+          230,
+          29,
+          18
+        ],
+        [
+          35,
+          54,
+          59
+        ],
+        [
+          17,
+          40,
+          283
+        ]
+      ]
+    },
+    "Hinglish": {
+      "accuracy": 0.6323296354992076,
+      "macroF1": 0.6235215625270071,
+      "total": 631,
+      "correct": 399,
+      "zero": 2,
+      "matrix": [
+        [
+          117,
+          33,
+          46
+        ],
+        [
+          20,
+          96,
+          37
+        ],
+        [
+          42,
+          54,
+          186
+        ]
+      ]
+    }
+  }
+}

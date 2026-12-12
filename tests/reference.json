@@ -1,0 +1,272 @@
+[
+  {
+    "text": "The support team was incredibly helpful and friendly!",
+    "clean": "the support team was incredibly helpful and friendly",
+    "probabilities": [
+      0.05274449003182571,
+      0.0030489560887118844,
+      0.9442065538794624
+    ]
+  },
+  {
+    "text": "My order arrived two days late and the box was damaged.",
+    "clean": "my order arrived two days late and the box was damaged",
+    "probabilities": [
+      0.9100700095932064,
+      0.011508987426924158,
+      0.07842100297986951
+    ]
+  },
+  {
+    "text": "Can I change the delivery address on my order?",
+    "clean": "can i change the delivery address on my order questionmark",
+    "probabilities": [
+      0.03868020871866178,
+      0.9478576922640377,
+      0.013462099017300356
+    ]
+  },
+  {
+    "text": "I love the new design. It's clean and easy to use.",
+    "clean": "i love the new design it s clean and easy to use",
+    "probabilities": [
+      0.002059921784865027,
+      0.00304394537082167,
+      0.9948961328443132
+    ]
+  },
+  {
+    "text": "The quality is excellent for the price.",
+    "clean": "the quality is excellent for the price",
+    "probabilities": [
+      0.01025691791593556,
+      0.004239785327404714,
+      0.9855032967566597
+    ]
+  },
+  {
+    "text": "Still waiting for a refund after three weeks.",
+    "clean": "still waiting for a refund after three weeks",
+    "probabilities": [
+      0.9662050940882441,
+      0.02000367632405609,
+      0.013791229587699719
+    ]
+  },
+  {
+    "text": "Do you have a mobile app?",
+    "clean": "do you have a mobile app questionmark",
+    "probabilities": [
+      0.02930379772846887,
+      0.9697001603523963,
+      0.000996041919134978
+    ]
+  },
+  {
+    "text": "The checkout process was fast and simple. Great work!",
+    "clean": "the checkout process was fast and simple great work",
+    "probabilities": [
+      0.008129888697091229,
+      0.004529819339201921,
+      0.9873402919637068
+    ]
+  },
+  {
+    "text": "Wonderful service, thank you for the quick response.",
+    "clean": "wonderful service thank you for the quick response",
+    "probabilities": [
+      0.0001370630192174532,
+      0.00041180576720005593,
+      0.9994511312135824
+    ]
+  },
+  {
+    "text": "My package never arrived. Terrible experience.",
+    "clean": "my package never neg_arrived terrible experience",
+    "probabilities": [
+      0.8326154563563964,
+      0.043840631448436564,
+      0.12354391219516692
+    ]
+  },
+  {
+    "text": "What time does the store open tomorrow?",
+    "clean": "what time does the store open tomorrow questionmark",
+    "probabilities": [
+      0.07262383434017643,
+      0.9076253900199462,
+      0.019750775639877316
+    ]
+  },
+  {
+    "text": "The new features are amazing!",
+    "clean": "the new features are amazing",
+    "probabilities": [
+      0.0034403078922082414,
+      0.013045803608442208,
+      0.9835138884993495
+    ]
+  },
+  {
+    "text": "Very comfortable and well made. Highly recommended.",
+    "clean": "very comfortable and well made highly recommended",
+    "probabilities": [
+      0.0018600068779475994,
+      0.0008069798873970074,
+      0.9973330132346554
+    ]
+  },
+  {
+    "text": "The app keeps crashing every time I try to sign in.",
+    "clean": "the app keeps crashing every time i try to sign in",
+    "probabilities": [
+      0.7996745621257598,
+      0.0899756429166479,
+      0.11034979495759221
+    ]
+  },
+  {
+    "text": "I received the email this morning.",
+    "clean": "i received the email this morning",
+    "probabilities": [
+      0.10134484415337541,
+      0.8150023783447595,
+      0.083652777501865
+    ]
+  },
+  {
+    "text": "Absolutely loved the food and the friendly staff.",
+    "clean": "absolutely loved the food and the friendly staff",
+    "probabilities": [
+      0.008849634794841498,
+      0.0005598835427924737,
+      0.990590481662366
+    ]
+  },
+  {
+    "text": "The setup was easy and everything works perfectly.",
+    "clean": "the setup was easy and everything works perfectly",
+    "probabilities": [
+      0.0026179612303107885,
+      0.0016134622506620796,
+      0.9957685765190272
+    ]
+  },
+  {
+    "text": "Where can I find my booking reference?",
+    "clean": "where can i find my booking reference questionmark",
+    "probabilities": [
+      0.04627803373349203,
+      0.9491319472897944,
+      0.004590018976713592
+    ]
+  },
+  {
+    "text": "Excellent product, I would definitely buy it again.",
+    "clean": "excellent product i would definitely buy it again",
+    "probabilities": [
+      0.02514093699461758,
+      0.009299279402773765,
+      0.9655597836026087
+    ]
+  },
+  {
+    "text": "Amazing customer service. You made my day!",
+    "clean": "amazing customer service you made my day",
+    "probabilities": [
+      0.04157321971903512,
+      0.010481145826714545,
+      0.9479456344542503
+    ]
+  },
+  {
+    "text": "Is there a way to download my receipt?",
+    "clean": "is there a way to download my receipt questionmark",
+    "probabilities": [
+      0.025694107460546928,
+      0.9633945341638246,
+      0.01091135837562855
+    ]
+  },
+  {
+    "text": "Really impressed with how quickly you fixed the issue.",
+    "clean": "really impressed with how quickly you fixed the issue",
+    "probabilities": [
+      0.06947995482715405,
+      0.010828350899973796,
+      0.9196916942728721
+    ]
+  },
+  {
+    "text": "Thank you for a fantastic experience.",
+    "clean": "thank you for a fantastic experience",
+    "probabilities": [
+      0.0007207794079332326,
+      0.0010180719511637814,
+      0.9982611486409031
+    ]
+  },
+  {
+    "text": "The food was delicious and the service was great.",
+    "clean": "the food was delicious and the service was great",
+    "probabilities": [
+      0.0016849214181556883,
+      5.2072161895561504e-05,
+      0.9982630064199487
+    ]
+  },
+  {
+    "text": "I can't recommend it.",
+    "clean": "i can not neg_recommend it",
+    "probabilities": [
+      0.8215319797432501,
+      0.11791125736529046,
+      0.06055676289145942
+    ]
+  },
+  {
+    "text": "I\u2019m not very happy with this!",
+    "clean": "i m not neg_happy with this",
+    "probabilities": [
+      0.9348423122373344,
+      0.043361361859073286,
+      0.021796325903592477
+    ]
+  },
+  {
+    "text": "@team Is it ready???",
+    "clean": "is it ready questionmark",
+    "probabilities": [
+      0.025509794207079408,
+      0.954723195674317,
+      0.019767010118603757
+    ]
+  },
+  {
+    "text": "Fast fast fast. https://example.org/test",
+    "clean": "fast fast fast",
+    "probabilities": [
+      0.01608087396685817,
+      0.16694940591155075,
+      0.8169697201215911
+    ]
+  },
+  {
+    "text": "No, it wasn't good.",
+    "clean": "no it was not neg_good",
+    "probabilities": [
+      0.9831460214979576,
+      0.01466454630841067,
+      0.002189432193631885
+    ]
+  },
+  {
+    "text": "bad &amp; slow",
+    "clean": "bad slow",
+    "probabilities": [
+      0.9957021305879753,
+      0.00375798880323567,
+      0.000539880608788994
+    ]
+  }
+]

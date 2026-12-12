@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="144" viewBox="0 0 388 144" fill="none">
+<defs>
+  <radialGradient id="happy" cx=".29" cy=".13" r=".93">
+    <stop stop-color="#91f4c7"/><stop offset=".48" stop-color="#50dda2"/><stop offset=".85" stop-color="#29bb87"/><stop offset="1" stop-color="#1ea67a"/>
+  </radialGradient>
+  <radialGradient id="amber" cx=".27" cy=".13" r=".94">
+    <stop stop-color="#ffe9a1"/><stop offset=".55" stop-color="#ffda6b"/><stop offset=".87" stop-color="#ffc346"/><stop offset="1" stop-color="#ec9b25"/>
+  </radialGradient>
+  <radialGradient id="sad" cx=".29" cy=".15" r=".92">
+    <stop stop-color="#ffc1ae"/><stop offset=".54" stop-color="#ff9285"/><stop offset=".89" stop-color="#f66c65"/><stop offset="1" stop-color="#e35a59"/>
+  </radialGradient>
+  <linearGradient id="rim" x2="0" y2="1"><stop stop-color="white" stop-opacity=".6"/><stop offset=".5" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
+  <linearGradient id="gleam" x2=".2" y2="1"><stop stop-color="white" stop-opacity=".72"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="4.4"/></filter>
+  <filter id="halo" x="-50%" y="-70%" width="200%" height="240%"><feGaussianBlur stdDeviation="1.4"/></filter>
+  <filter id="shade" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="1.2" dy="4" stdDeviation="3.2" flood-color="#5c654a" flood-opacity=".18"/></filter>
+  <path id="bubble" d="M-4-39C25-39 48-34 49-6 51 20 37 33 17 35L-1 36C-10 43-20 48-25 48Q-29 48-27 43L-23 34C-41 30-49 20-49-2-49-28-36-39-4-39Z"/>
+  <path id="gloss" d="M-39-17Q-35-32-14-33" stroke="url(#gleam)" stroke-width="5.8" stroke-linecap="round" filter="url(#halo)" opacity=".83"/>
+  <path id="spark" d="M0-12C2-3 3-2 10 0 3 1.8 2 3 0 12-2 3-3 2-10 0-3-2-2-3 0-12Z"/>
+</defs>
+<path d="M4 87C36 117 74 100 61 85S31 125 108 111 M265 106C322 126 362 93 345 86S334 116 382 83" stroke="#98c9b6" stroke-width="1.6" stroke-dasharray="4 5" stroke-linecap="round"/>
+<g filter="url(#blur)" opacity=".20">
+  <ellipse cx="131" cy="120" rx="40" ry="3.2" fill="#4f9876"/>
+  <ellipse cx="210" cy="130" rx="33" ry="2.9" fill="#ac884e"/>
+  <ellipse cx="279" cy="119" rx="33" ry="2.8" fill="#976959"/>
+</g>
+<use href="#spark" transform="translate(57 52) rotate(-9) scale(.92)" fill="#6ec59f"/>
+<use href="#spark" transform="translate(208 27) rotate(3) scale(.69)" fill="#f8bd45"/>
+<use href="#spark" transform="translate(335 60) rotate(11) scale(.79)" fill="#5bb38c"/>
+<circle cx="313" cy="23" r="3.2" fill="#fac76a"/>
+<circle cx="34" cy="73" r="2.8" fill="#abd9c6"/>
+<path d="M76 24l-6-8M84 19l-2-9M68 31l-8-4" stroke="#6cc29f" stroke-width="3.3" stroke-linecap="round"/>
+<g transform="translate(128 64) rotate(-11) scale(1.09)" filter="url(#shade)">
+  <use href="#bubble" y="3.1" fill="#189569"/>
+  <use href="#bubble" fill="url(#happy)" stroke="url(#rim)" stroke-width="1.7"/>
+  <use href="#gloss"/>
+  <g fill="#114538"><ellipse cx="-15" cy="-7" rx="4" ry="6.3"/><ellipse cx="17" cy="-7" rx="4" ry="6.3"/></g>
+  <path d="M-12 7C-7 20 10 21 15 7" stroke="#114538" stroke-linecap="round" stroke-width="4.5"/>
+  <g fill="#e0ffce" opacity=".39" filter="url(#halo)"><ellipse cx="-25" cy="4" rx="6" ry="3"/><ellipse cx="28" cy="4" rx="6" ry="3"/></g>
+</g>
+<g transform="translate(269 65) rotate(11) scale(.88)" filter="url(#shade)">
+  <use href="#bubble" transform="scale(-1 1)" y="3.5" fill="#dc5751"/>
+  <use href="#bubble" transform="scale(-1 1)" fill="url(#sad)" stroke="url(#rim)" stroke-width="1.7"/>
+  <use href="#gloss"/>
+  <g fill="#602d2a"><ellipse cx="-17" cy="-6" rx="4" ry="6.4"/><ellipse cx="14" cy="-6" rx="4" ry="6.4"/></g>
+  <path d="M-13 17C-9 6 5 6 10 17" stroke="#602d2a" stroke-linecap="round" stroke-width="4.9"/>
+  <g fill="#ff5a51" opacity=".56" filter="url(#halo)"><ellipse cx="-28" cy="6" rx="6" ry="3.6"/><ellipse cx="25" cy="6" rx="6" ry="3.6"/></g>
+</g>
+<g transform="translate(202 87) rotate(4) scale(.82)" filter="url(#shade)">
+  <use href="#bubble" y="3.4" fill="#e8a02a"/>
+  <use href="#bubble" fill="url(#amber)" stroke="url(#rim)" stroke-width="1.8"/>
+  <use href="#gloss"/>
+  <g fill="#513b1f"><ellipse cx="-16" cy="-7" rx="4.3" ry="6.4"/><ellipse cx="16" cy="-7" rx="4.3" ry="6.4"/></g>
+  <path d="M-10 12h20" stroke="#513b1f" stroke-linecap="round" stroke-width="5"/>
+</g>
+</svg>

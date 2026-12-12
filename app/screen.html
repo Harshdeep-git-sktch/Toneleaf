@@ -1,0 +1,136 @@
+
+<header class="top">
+  <div class="wrap navrow">
+    <a href="#analyzer" class="brand"><img src="./assets/logo.svg" width="38" height="38" alt="">Toneleaf</a>
+    <nav aria-label="Main">
+      <a href="#analyzer" id="analyzerLink" aria-current="page"><i data-icon="grid"></i>Analyzer</a>
+      <a href="#report" id="reportLink"><i data-icon="chart"></i>Model report</a>
+      <button id="history"><i data-icon="history"></i>History</button>
+    </nav>
+    <div class="user"><a href="./Toneleaf-source.zip" class="button source" download aria-label="Download source code" title="Download project ZIP"><i data-icon="code"></i><span>Source code</span></a>
+    <button class="button primary" id="signIn"><i data-icon="person"></i><span id="who">Log in</span></button></div>
+  </div>
+</header>
+<noscript>Turn on JavaScript to use the trained model in your browser.</noscript>
+<main class="wrap">
+  <div class="hero">
+    <div><h1 id="pageTitle">Feedback analyzer</h1>
+    <p id="subtitle">Analyze English, Hindi and Hinglish feedback in a message or CSV.</p></div>
+    <img src="./assets/moods.svg" width="388" height="144" alt="">
+  </div>
+  <div id="failure" hidden role="alert" class="notice error">We couldn't load the project files. Check your connection and <button id="retry">try again</button>.</div>
+  <section id="analyzer" aria-label="Analyzer">
+    <div class="dashboard">
+      <div class="panel composer">
+        <div class="tabs" role="group" aria-label="Input method">
+          <button aria-pressed="true" id="singleTab"><i data-icon="message"></i>Single message</button>
+          <button aria-pressed="false" id="csvTab"><i data-icon="upload"></i>Upload CSV</button>
+        </div>
+        <form id="singleForm">
+          <div class="inputbox">
+            <textarea id="message" placeholder="Type or paste your feedback here..." aria-label="Feedback message" maxlength="2000"></textarea>
+            <div class="languageControl"><i data-icon="globe"></i><select id="lang" aria-label="Message language"><option value="Auto">Auto-detect</option><option>English</option><option>Hindi</option><option>Hinglish</option></select><i data-icon="down"></i></div>
+            <span id="counter">0 / 2,000</span>
+          </div>
+          <div class="actions">
+            <button class="example" type="button" id="example"><i data-icon="shuffle"></i>Try an example</button>
+            <button class="button primary" type="submit" id="analyze" disabled><i data-icon="sparkles"></i>Analyze sentiment</button>
+          </div>
+        </form>
+        <form id="csvForm" hidden>
+          <input id="file" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values" hidden>
+          <button type="button" id="dropzone">
+            <span class="uploadsymbol"><i data-icon="upload"></i></span>
+            <strong>Drop your CSV here or <span>browse files</span></strong>
+            <small>UTF-8 · Up to 5,000 rows · 2 MB max</small>
+          </button>
+          <div id="csvOptions" hidden>
+            <div class="fileline"><i data-icon="file"></i><strong id="filename"></strong><button type="button" class="iconbtn" id="removeFile" title="Remove file" aria-label="Remove file"><i data-icon="x"></i></button></div>
+            <div class="options"><label for="column">Feedback column</label>
+            <div class="selectbox"><select id="column"></select><i data-icon="down"></i></div></div>
+            <div class="options"><label for="csvLang">Language</label><div class="selectbox"><select id="csvLang"><option value="Auto">Auto-detect each row</option><option>English</option><option>Hindi</option><option>Hinglish</option></select><i data-icon="down"></i></div></div>
+            <div class="optionfooter"><label><input type="checkbox" id="heading" checked> First row is a header</label><span id="rowCount"></span></div>
+            <p id="previewText"></p>
+          </div>
+          <div class="actions">
+            <a href="./sample-feedback.csv" download class="example"><i data-icon="download"></i>Sample CSV</a>
+            <button class="button primary" type="submit" id="analyzeFile" disabled><i data-icon="sparkles"></i>Analyze CSV</button>
+          </div>
+        </form>
+        <div id="feedbackStatus" role="status" aria-live="polite" hidden></div>
+      </div>
+      <section class="panel summary" aria-labelledby="overviewTitle">
+        <div class="summarytop">
+          <h2 id="overviewTitle">Sentiment overview</h2>
+          <div class="chartSwitch" role="group" aria-label="Chart type">
+            <button class="iconbtn" id="donut" aria-pressed="true" aria-label="Donut chart" title="Donut chart"><i data-icon="donut"></i></button>
+            <button class="iconbtn" id="bar" aria-pressed="false" aria-label="Bar chart" title="Bar chart"><i data-icon="bars"></i></button>
+          </div>
+        </div>
+        <div id="visual"><p class="loading">Loading the model…</p></div>
+      </section>
+    </div>
+    <section id="results" aria-labelledby="resultsTitle" class="panel results">
+      <div class="toolbar">
+        <div class="titlegroup"><h2 id="resultsTitle">Feedback results</h2>
+          <div class="selectbox dataset"><i data-icon="database"></i><select aria-label="Active dataset" id="dataset"><option value="sample">Sample data</option></select><i data-icon="down"></i></div>
+        </div>
+        <div class="tools">
+          <div class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="Search feedback..." aria-label="Search feedback"></div>
+          <div class="selectbox filter"><i data-icon="filter"></i><select id="filter" aria-label="Filter by sentiment">
+            <option value="all">All sentiments</option><option value="positive">Positive</option><option value="neutral">Neutral</option><option value="negative">Negative</option></select><i data-icon="down"></i></div>
+          <button class="button" id="export" disabled><i data-icon="download"></i>Export CSV</button>
+        </div>
+      </div>
+      <div id="dataNotice" hidden></div>
+      <table id="resultTable">
+        <thead><tr><th>Feedback</th><th>Sentiment</th><th><button id="sort" type="button">Confidence <i data-icon="sort"></i></button></th><th aria-label="Details"></th></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+      <div id="paging"><span id="range" aria-live="polite"></span>
+        <div><button class="iconbtn" id="prev" aria-label="Previous page" disabled><i data-icon="left"></i></button><span id="pageNumber"></span><button class="iconbtn" id="next" aria-label="Next page" disabled><i data-icon="right"></i></button></div>
+      </div>
+    </section>
+  </section>
+  <section id="report" hidden aria-label="Model report"><p class="loading">Loading report…</p></section>
+</main>
+<footer class="wrap"><button id="about">Harshdeep Singh · BCA AI &amp; ML</button><span><i data-icon="shield"></i>Only reports you choose to save leave this tab</span></footer>
+<dialog id="aboutModal" aria-labelledby="aboutTitle">
+  <div class="modalheader"><img src="./assets/logo.svg" alt="" width="40" height="40"><button class="iconbtn" id="close" aria-label="Close"><i data-icon="x"></i></button></div>
+  <h2 id="aboutTitle">About Toneleaf</h2><p>A BCA AI &amp; ML portfolio project by <strong>Harshdeep Singh</strong> at Lovely Professional University.</p>
+  <p>Python, Pandas and scikit-learn train the model. The browser applies the learned weights locally. Analysis and chat run in this tab. Save a report to store an encrypted copy in your account. Log out to clear the tab.</p>
+  <div class="modalactions"><a href="#report" class="button" id="readReport">Model report</a><a class="button primary" href="./Toneleaf-source.zip" download><i data-icon="download"></i>Source code</a></div>
+</dialog>
+<button id="ask" class="button primary" aria-controls="assistant" aria-expanded="false"><i data-icon="sparkles"></i> Ask Toneleaf</button>
+<aside id="assistant" aria-label="Feedback assistant" hidden>
+  <div class="modalheader"><img src="./assets/logo.svg" width="36" height="36" alt=""><div><h2>Ask Toneleaf</h2><small id="chatSource"></small></div><button class="iconbtn" id="chatClose" aria-label="Close assistant"><i data-icon="x"></i></button></div>
+  <div id="dialogue" aria-live="polite"></div>
+  <div id="prompts"><button>Summarize feedback</button><button>Top complaints</button><button>Suggest improvements</button><button>Low confidence</button></div>
+  <form id="chatForm"><input id="question" type="text" maxlength="400" placeholder="Ask about these results..." aria-label="Ask a question" required autocomplete="off"><button id="send" aria-label="Send question" class="iconbtn"><i data-icon="send"></i></button></form>
+  <small class="caption">Local AI assistant · Check examples before acting</small>
+</aside>
+<dialog id="account" aria-labelledby="accountTitle">
+  <div class="modalheader"><img src="./assets/logo.svg" width="37" height="37" alt=""><button class="iconbtn" id="accountClose" aria-label="Close account"><i data-icon="x"></i></button></div>
+  <h2 id="accountTitle">Log in to Toneleaf</h2>
+  <form id="accountForm" autocomplete="on">
+    <p id="accessHint"></p>
+    <label>Username<input type="text" id="username" required pattern="[A-Za-z0-9_]{3,24}" title="3 to 24 letters, digits or underscores" placeholder="Your username" maxlength="24" autocomplete="username" autocapitalize="none"></label>
+    <label>Password<input type="password" id="password" required minlength="15" maxlength="128" placeholder="At least 15 characters" autocomplete="current-password"></label>
+    <label id="repeatBox" hidden>Confirm password<input type="password" id="repeat" autocomplete="new-password" maxlength="128"></label>
+    <small id="passwordNote" hidden>Use a unique passphrase. Lost passwords cannot be recovered and your saved reports will be inaccessible.</small>
+    <button class="button primary" id="submitAccess">Log in</button>
+    <button class="textlink" id="switchAccount" type="button">Create an account</button>
+  </form>
+  <section id="library" hidden>
+    <p id="signedInAs"></p>
+    <form id="saveForm">
+      <label>Report name<input type="text" id="savedName" maxlength="80" required></label>
+      <small id="saveHint"></small>
+      <button class="button primary" id="saveReport"><i data-icon="save"></i>Save analysis</button>
+    </form>
+    <h3>Saved reports</h3>
+    <div id="savedList"></div>
+    <div class="modalactions"><button id="logout" class="button">Log out</button><button id="closeAccount" class="textlink">Delete account</button></div>
+  </section>
+  <div id="authStatus" role="status" hidden></div>
+</dialog>
